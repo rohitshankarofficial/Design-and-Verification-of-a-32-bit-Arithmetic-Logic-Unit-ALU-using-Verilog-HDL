@@ -1,0 +1,1 @@
+# Design-and-Verification-of-a-32-bit-Arithmetic-Logic-Unit-ALU-using-Verilog-HDL
